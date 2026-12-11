@@ -1,0 +1,9 @@
+.RData
+.Rhistory
+.Rproj.user/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
